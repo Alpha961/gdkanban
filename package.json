@@ -88,5 +88,10 @@
   "engines": {
     "node": ">=20"
   },
+  "author": "liujunhe",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Alpha961/gdkanban.git"
+  },
   "license": "Apache-2.0"
 }
